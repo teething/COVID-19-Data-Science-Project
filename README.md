@@ -30,3 +30,6 @@ With more time, I would investigate whether the relationship remains similar aft
 
 ## Conclusion
 Among the 103 countries analyzed, higher recorded extreme poverty rates were associated with lower COVID-19 vaccination coverage in late 2022. However, the results are exploratory and should not be interpreted as causal or necessarily representative of all countries.
+
+## Dataset used
+https://www.kaggle.com/datasets/aliahmadmphil/global-covid-19-pandemic-full-data-2020-2026
