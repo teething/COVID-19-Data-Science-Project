@@ -17,7 +17,7 @@ The analysis is subject to limitations arising from data availability, country c
 
 Country-level associations do not establish causation. Differences in reporting practices, vaccination policies, healthcare infrastructure, and other socioeconomic factors may also influence observed relationships.
 
-The filtering and data-cleaning process may affect the resulting sample and conclusions. These considerations are discussed in teh accompanying presentation.
+The filtering and data-cleaning process may affect the resulting sample and conclusions. These considerations are discussed in the accompanying presentation.
 
 ## Future Directions and Conclusion
 My initial interest was in whether this dataset could help validate findings from a research paper about domestic COVID-19 transmission. However, the variables provided cannot identify where infections originated. Investigating that question would require additional information, such as travel histories and viral genomic sequencing. I therefore shifted toward a question that could be examined using the available data.
